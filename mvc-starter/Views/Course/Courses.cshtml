@@ -1,0 +1,7 @@
+@model List<mvc_starter.Models.Course>
+
+<div class="row">
+@foreach (var course in Model){
+    @await Html.PartialAsync("_Course", course)
+}
+</div>

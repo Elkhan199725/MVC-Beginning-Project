@@ -94,3 +94,4 @@ C:\Users\Asus\OneDrive\Desktop\ASP-NET\mvc-starter\obj\Debug\net9.0\refint\inita
 C:\Users\Asus\OneDrive\Desktop\ASP-NET\mvc-starter\obj\Debug\net9.0\initals.pdb
 C:\Users\Asus\OneDrive\Desktop\ASP-NET\mvc-starter\obj\Debug\net9.0\initals.genruntimeconfig.cache
 C:\Users\Asus\OneDrive\Desktop\ASP-NET\mvc-starter\obj\Debug\net9.0\ref\initals.dll
+C:\Users\Asus\OneDrive\Desktop\ASP-NET\mvc-starter\obj\Debug\net9.0\initals.sourcelink.json

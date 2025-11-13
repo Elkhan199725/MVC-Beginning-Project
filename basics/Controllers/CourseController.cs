@@ -20,11 +20,6 @@ public class CourseController : Controller
         return View(course);
     }
 
-    public IActionResult About()
-    {
-        return View("CourseIndex");
-    }
-
     public IActionResult Details()
     {
         var course = new Course
@@ -32,10 +27,16 @@ public class CourseController : Controller
             Id = 1,
             Name = "ASP.NET Core MVC",
             Description = "Learn the basics of ASP.NET Core MVC.",
-            Image = "best courses.jpg"
+            Image = "c programming.jpg"
         };
         return View(course);
     }
+
+    public IActionResult About()
+    {
+        return View("CourseIndex");
+    }
+
 
     public IActionResult CourseList()
     {

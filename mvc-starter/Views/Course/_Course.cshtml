@@ -1,0 +1,13 @@
+@model Course
+
+<div class="col-12 col-md-4 mb-3" id="@Model.Id">
+    <div class="card h-100">
+        <img src="~/img/@Model.Img" class="card-img-top" width="200" height="200" alt="@Model.Title" />
+        <div class="card-body">
+            <a asp-controller="Course" asp-action="Details" asp-route-id="@Model.Id">
+                <h5 class="card-title">@Model.Title</h5>
+            </a>
+            <p class="card-text">@Model.Description</p>
+        </div>
+    </div>
+</div>
