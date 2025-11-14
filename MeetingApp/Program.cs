@@ -7,6 +7,11 @@ var app = builder.Build();
 // rest api
 // razor pages
 
-app.MapGet("/", () => "Hello World!");
+// app.MapDefaultControllerRoute();
+
+app.MapControllerRoute(
+    name: "default",
+    pattern: "{controller=Meeting}/{action=Index}/{id?}"
+);
 
 app.Run();
