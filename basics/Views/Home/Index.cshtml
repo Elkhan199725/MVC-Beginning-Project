@@ -1,5 +1,26 @@
-﻿<h1 class="display-4">Welcome to the Home Page</h1>
+﻿@model List<Course>
+
 
 @section Header {
     @await Html.PartialAsync("_Header")
 }
+
+<div class="row">
+    @foreach (var course in Model)
+    {
+        if (course.IsActive == true && course.IsHome == true)
+        {
+            <div class="col-3">
+                <div class="card">
+                    <img src="~/img/@course.Image" class="card-img-top" alt="@course.Name" />
+                    <div class="card-body">
+                        <h5 class="card-title">@course.Name</h5>
+                        <p class="card-text">@course.Description</p>
+                        <a asp-controller="Course" asp-action="Details" asp-route-id="@course.Id" class="btn btn-primary">View
+                            Details</a>
+                    </div>
+                </div>
+            </div>
+        }
+    }
+</div>

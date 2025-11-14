@@ -15,37 +15,25 @@ public class CourseController : Controller
             Id = 1,
             Name = "ASP.NET Core MVC",
             Description = "Learn the basics of ASP.NET Core MVC.",
-            Image = "c programming.jpg"
+            Image = "c_programming.jpg"
         };
         return View(course);
     }
 
-    public IActionResult Details()
+    public IActionResult Details(int? id)
     {
-        var course = new Course
+        if (id == null)
         {
-            Id = 1,
-            Name = "ASP.NET Core MVC",
-            Description = "Learn the basics of ASP.NET Core MVC.",
-            Image = "c programming.jpg"
-        };
-        return View(course);
-    }
+            return RedirectToAction("CourseList");
+        }
+        var course = Repository.GetCourseById(id);
 
-    public IActionResult About()
-    {
-        return View("CourseIndex");
+        return View(course);
     }
 
 
     public IActionResult CourseList()
     {
-        var courses = new List<Course>
-        {
-            new() { Id = 1, Name = "ASP.NET Core MVC", Description = "Learn the basics of ASP.NET Core MVC.", Image = "best courses.jpg" },
-            new() { Id = 2, Name = "Entity Framework Core", Description = "Introduction to Entity Framework Core.", Image = "c programming.jpg" },
-            new() { Id = 3, Name = "Razor Pages", Description = "Building web apps with Razor Pages.", Image = "udemy courses.jpg" }
-        };
-        return View(courses);
+        return View(Repository.Courses);
     }
 }
